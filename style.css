@@ -142,3 +142,8 @@ body[data-mode="lose"] .overlay{z-index:2;align-items:flex-end;justify-content:c
 body[data-mode="lose"] .overlay h2{font-size:clamp(19px,5vw,54px)}
 body[data-mode="lose"] .overlay-tools{justify-content:center}
 body[data-mode="lose"] .ios-hint{display:none}
+body[data-mode="lose"][data-continue="true"] .roster-select,
+body[data-mode="lose"][data-continue="true"] #action{display:none}
+#continueChoices:not([hidden]){display:flex;justify-content:center;gap:8px;margin:8px auto}
+#continueChoices button{min-height:40px;padding:6px 14px;font:inherit;cursor:pointer;color:#f9ecd4;background:#242b3b;border:1px solid #8d91a7}
+#continueChoices button:focus-visible{outline:2px solid #ffd478;outline-offset:2px}

@@ -27,7 +27,7 @@
       <div id="cue" hidden role="status"></div>
       <div id="toast" class="toast" hidden role="status"></div>
       <div class="overlay" id="overlay">
-        <div><h2 id="title">雨夜街口</h2><p id="subtitle">五條命，闖過十關，挑戰拳王。</p><label class="roster-select">角色<select id="heroSelect"><option value="ahTing">阿霆</option><option value="ato">阿拓</option></select></label><button type="button" id="action">開始遊戲</button><div class="overlay-tools"><button type="button" class="sound-btn" aria-pressed="true">音效開啟</button><button type="button" class="fs-btn">全螢幕</button></div></div>
+        <div><h2 id="title">雨夜街口</h2><p id="subtitle">五條命，闖過十關，挑戰拳王。</p><label class="roster-select">角色<select id="heroSelect"><option value="ahTing">阿霆</option><option value="ato">阿拓</option></select></label><label class="roster-select">難度<select id="difficultySelect"><option value="easy">簡單</option><option value="normal" selected>普通</option><option value="hard">困難</option></select></label><button type="button" id="action">開始遊戲</button><div id="continueChoices" hidden><button type="button" id="continueYes">Y 接關</button><button type="button" id="continueNo">N 結束</button></div><div class="overlay-tools"><button type="button" class="sound-btn" aria-pressed="true">音效開啟</button><button type="button" class="fs-btn">全螢幕</button></div></div>
       </div>
     </div>
   </section>
@@ -37,16 +37,16 @@
       <button type="button" class="b-punch" data-key="KeyI">拳</button>
       <button type="button" class="b-kick" data-key="KeyJ">踢</button>
       <button type="button" class="b-up" data-key="KeyK">昇龍拳</button>
-      <button type="button" class="b-spin" data-key="KeyM">旋風腿</button><small class="mobile-input-hint">踢＋昇龍 跳躍　拳＋踢 遠招　拳＋旋風 抓摔</small>
+      <button type="button" class="b-spin" data-key="KeyM">旋風腿</button><small class="mobile-input-hint">J＋K 跳躍　阿霆 I＋J 火爪　I＋M 抓摔</small>
       <button type="button" class="b-pause" data-key="Escape">暫停</button>
     </div>
   </div>
   <div class="controls" aria-label="鍵盤操作">
     <span>方向鍵／WASD 走位・按住 Shift 跑步・連按同向閃身・長按後＋下防禦</span>
-    <span>I 拳・J 踢・K 昇龍拳・M 旋風腿</span>
-    <span>J＋K 跳躍・空中 J 飛踢・I＋J 裂地光爪・I＋M 抓人，J 拋出</span>
+    <span>I 拳・J 踢・阿霆 K 火龍昇龍拳／M 旋風腿・阿拓 K 雷鷹飛踢／M 翻身迴旋踢</span>
+    <span>J＋K 跳躍・空中 J 飛踢・阿霆 I＋J 裂地火爪・I＋M 抓人，J 拋出</span>
     <span>I＋K 掃腿・J＋M 斜下飛踢・K＋M 雙掌震擊・格擋後 I 反擊掌・Esc 暫停</span>
-    <span class="padhint">手把 X 拳・A 踢・RB 昇龍拳・Y 旋風腿・B 閃身・LB 防禦・按住左搖桿跑步</span>
+    <span class="padhint">手把 X 拳・A 踢・RB／Y 角色招式・B 閃身・LB 防禦・按住左搖桿跑步</span>
   </div>
 </main>
 <div class="rotate" id="rotate" role="alert"><div class="rot-icon">📱</div><strong>請將手機轉為橫向</strong><small>遊戲需要橫向畫面。若沒有反應，請確認系統的「自動旋轉」已開啟。</small></div>
@@ -87,6 +87,14 @@
 <script type="application/octet-stream" id="actionSheet15">assets/actionSheet15.png</script>
 <script type="application/octet-stream" id="actionSheet16">assets/actionSheet16.png</script>
 <script type="application/octet-stream" id="actionSheet17">assets/actionSheet17.png</script>
+<script type="application/octet-stream" id="actionSheet18">assets/actionSheet18.png</script>
+<script type="application/octet-stream" id="actionSheet19">assets/actionSheet19.png</script>
+<script type="application/octet-stream" id="actionSheet20">assets/actionSheet20.png</script>
+<script type="application/octet-stream" id="stationEntryAsset">assets/stationEntryAsset.webp</script>
+<script type="application/octet-stream" id="stationHallAsset">assets/stationHallAsset.webp</script>
+<script type="application/octet-stream" id="hotelAsset">assets/hotelAsset.png</script>
+<script type="application/octet-stream" id="actionSheet21">assets/actionSheet21.png</script>
+<script type="application/octet-stream" id="actionSheet22">assets/actionSheet22.png</script>
 <script src="game.js"></script>
 </body>
 </html>
